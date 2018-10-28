@@ -13,5 +13,5 @@
 - Добавить препятствие
 - Анимировать кота
 - Добавить счёт
-
+![](https://github.com/Nomlees/MyCatJump/blob/master/android/assets/catgif2.gif)
 ![](https://github.com/Nomlees/MyCatJump/blob/master/android/assets/catgif.gif)
